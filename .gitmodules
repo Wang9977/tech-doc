@@ -1,4 +1,4 @@
 [submodule "openclaw"]
-	path = openclaw
+	path = openclaw/source
 	url = https://github.com/openclaw/openclaw.git
 	shallow = true
