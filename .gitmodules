@@ -2,3 +2,6 @@
 	path = openclaw/source
 	url = https://github.com/openclaw/openclaw.git
 	shallow = true
+[submodule "hermes/source"]
+	path = hermes/source
+	url = https://github.com/NousResearch/hermes-agent.git
